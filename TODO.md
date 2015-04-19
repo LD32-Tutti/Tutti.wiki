@@ -1,7 +1,5 @@
-* Boss attack Animation
+# Later / Not in scope
 * Creep attack Animation
-* Game introduction
-* End of Game
 * Upgrade boss
 * Spend gold/points/Creeps dead when upgrading boss
 
@@ -13,3 +11,6 @@
 * change wall size => rotate wall
 * Amount of gold/points/Creeps dead
 * Spend gold/points/Creeps dead when building walls
+* Game introduction
+* End of Game
+* Boss attack Animation
