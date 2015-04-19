@@ -2,8 +2,6 @@
 * Creep attack Animation
 * Game introduction
 * End of Game
-* Amount of gold/points/Creeps dead
-* Spend gold/points/Creeps dead when building walls
 * Upgrade boss
 * Spend gold/points/Creeps dead when upgrading boss
 
@@ -13,3 +11,5 @@
 * Boss death
 * Creep death
 * change wall size => rotate wall
+* Amount of gold/points/Creeps dead
+* Spend gold/points/Creeps dead when building walls
