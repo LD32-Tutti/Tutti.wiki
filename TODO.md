@@ -2,9 +2,9 @@
 * Creep attack Animation
 * Upgrade boss
 * Spend gold/points/Creeps dead when upgrading boss
-* Fix: Stomp VFX not horizontal
 
 # Done
+* Fix: Stomp VFX not horizontal
 * Prevent creeps from attacking behind walls
 * Prevent from blocking creeps
 * Boss attack Creeps
