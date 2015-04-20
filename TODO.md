@@ -4,6 +4,7 @@
 * Spend gold/points/Creeps dead when upgrading boss
 * Prevent from blocking creeps
 * Fix: Stomp VFX not horizontal
+* Prevent creeps from attacking behind walls
 
 # Done
 * Boss attack Creeps
