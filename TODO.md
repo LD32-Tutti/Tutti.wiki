@@ -3,6 +3,8 @@
 * Upgrade boss
 * Spend gold/points/Creeps dead when upgrading boss
 
+* Fix: Stomp VFX not horizontal
+
 # Done
 * Boss attack Creeps
 * Creep attack Monster
